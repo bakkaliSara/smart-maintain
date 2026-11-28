@@ -13,7 +13,6 @@ print("Starting Step 3: Generate RUL & Alert Labels...\n")
 
 for fd in files:
     print(f"--- Processing {fd} ---")
-    
     # Load preprocessed datasets
     train_df = pd.read_csv(os.path.join(work_dir, f'train_{fd}_preprocessed.csv'))
     test_df = pd.read_csv(os.path.join(work_dir, f'test_{fd}_preprocessed.csv'))

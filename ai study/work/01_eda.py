@@ -5,7 +5,7 @@ import seaborn as sns
 import os
 
 # Set up paths
-data_dir = '../'
+DATA_DIR = './data'
 files = ['train_FD001.txt', 'train_FD002.txt', 'train_FD003.txt', 'train_FD004.txt']
 
 # Column names based on readme.txt
@@ -27,7 +27,7 @@ for name, df in datasets.items():
     print(f"Total Missing Values: {df.isnull().sum().sum()}")
     print("Data Types (first 5 columns):")
     print(df.dtypes.head())
-    print("-" * 30)
+    print("-" * 30 )
 print()
 
 print("Task 3: Plot sensor trends over cycles per engine - spot degradation")
